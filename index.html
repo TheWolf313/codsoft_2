@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Primary">
+        <a href="#top" class="logo">Landing Page</a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#company">Company</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+
+        <a href="#contact" class="btn nav-cta">Contact Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Digital product studio</p>
+            <h1>Design &amp; Technology that Transforms</h1>
+            <p>
+              We create modern digital products that combine strategy, design, and
+              engineering to help ambitious businesses innovate faster.
+            </p>
+            <a href="#contact" class="btn hero-btn">Start Your Project</a>
+          </div>
+
+          <div class="hero-art reveal">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="card card-main">
+              <h3>Product Vision</h3>
+              <p>From concept to launch with measurable impact.</p>
+            </div>
+            <div class="card card-secondary">
+              <h3>Smart Scale</h3>
+              <p>Design systems and reliable platforms built to grow.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features section-light" id="services">
+        <div class="container reveal">
+          <div class="section-heading">
+            <h2>What We Deliver</h2>
+            <p>Focused solutions that move your product and business forward.</p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="icon" aria-hidden="true">⚡</span>
+              <h3>Rapid Prototyping</h3>
+              <p>Validate ideas quickly with interactive concepts and user feedback.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon" aria-hidden="true">🎯</span>
+              <h3>Product Strategy</h3>
+              <p>Define clear priorities and outcomes with a data-informed roadmap.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon" aria-hidden="true">🛠️</span>
+              <h3>Engineering Excellence</h3>
+              <p>Build scalable, maintainable solutions with modern architecture.</p>
+            </article>
+            <article class="feature-card">
+              <span class="icon" aria-hidden="true">📈</span>
+              <h3>Growth Optimization</h3>
+              <p>Improve conversion and retention through continuous iteration.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-white" id="company">
+        <div class="container about-grid reveal">
+          <div class="about-copy">
+            <h2>Built for Teams That Want Momentum</h2>
+            <p>
+              We partner with founders and product teams to simplify complexity,
+              ship better experiences, and unlock sustainable growth.
+            </p>
+            <p>
+              Our multidisciplinary approach blends UX thinking, visual design, and
+              robust development so every launch creates real business value.
+            </p>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="visual-layer layer-a"></div>
+            <div class="visual-layer layer-b"></div>
+            <div class="visual-layer layer-c"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <div class="container reveal cta-wrap">
+          <h2>Ready to Build Something Meaningful?</h2>
+          <p>Let us turn your next idea into a polished digital experience.</p>
+          <a href="#top" class="btn cta-btn">Book a Free Consultation</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="resources">
+      <div class="container footer-grid">
+        <p class="footer-brand">BrandName</p>
+        <ul class="footer-links" id="work">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#company">Company</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+        <ul class="footer-social" id="blog">
+          <li><a href="#" aria-label="Twitter">Tw</a></li>
+          <li><a href="#" aria-label="LinkedIn">In</a></li>
+          <li><a href="#" aria-label="Dribbble">Dr</a></li>
+        </ul>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 BrandName. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const header = document.querySelector(".site-header");
+      const onScroll = () => {
+        if (window.scrollY > 20) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      };
+      window.addEventListener("scroll", onScroll);
+      onScroll();
+    </script>
+  </body>
+</html>
